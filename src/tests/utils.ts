@@ -37,16 +37,15 @@ export async function resolveRules(config: readonly Linter.Config[], filePath: s
   const eslint = new ESLint({ overrideConfig: config as Linter.Config[], overrideConfigFile: true })
 
   const resolved = await eslint.calculateConfigForFile(filePath)
-  const rules = (resolved.rules ?? {}) as Record<string, Linter.RuleEntry>
+  const rules = resolved?.rules ?? {}
 
   const result: Record<string, unknown> = {}
 
   const sortedNames = Object.keys(rules).toSorted((a, b) => a.localeCompare(b))
 
   for (const name of sortedNames) {
-    const entry = rules[name]!
-    const [rawSeverity, ...options] = Array.isArray(entry) ? entry : [entry]
-    const severity = SEVERITY_LABELS[rawSeverity as number] ?? rawSeverity
+    const [rawSeverity, ...options] = rules[name]!
+    const severity = SEVERITY_LABELS[rawSeverity]
 
     // Отброс отключённых правил — в снапшоте только применяемые
     if (severity === "off") continue
