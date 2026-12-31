@@ -6,6 +6,8 @@ export default [
   ...ymlConfigs.standard,
   ...ymlConfigs.prettier,
 
+  { name: "yml/base", rules: { "yml/no-boolean-key": "error" } },
+
   {
     files: ["*.yaml", "**/*.yaml", "*.yml", "**/*.yml", "**/*.vue"],
     ignores: [".github/**"],
