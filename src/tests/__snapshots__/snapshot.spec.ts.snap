@@ -2004,13 +2004,6 @@ exports[`Снапшот итоговых правил > React (src/Example.tsx) 
     },
   ],
   "unicorn/no-nonstandard-builtin-properties": "error",
-  "unicorn/no-null": [
-    "error",
-    {
-      "checkArguments": true,
-      "checkStrictEquality": false,
-    },
-  ],
   "unicorn/no-object-as-default-parameter": "error",
   "unicorn/no-object-methods-with-collections": "error",
   "unicorn/no-optional-chaining-on-undeclared-variable": "error",
@@ -2200,13 +2193,6 @@ exports[`Снапшот итоговых правил > React (src/Example.tsx) 
   "unicorn/prefer-class-fields": "error",
   "unicorn/prefer-classlist-toggle": "error",
   "unicorn/prefer-code-point": "error",
-  "unicorn/prefer-combined-guards": [
-    "error",
-    {
-      "checkCompoundConditions": false,
-      "checkMultiStatementBodies": false,
-    },
-  ],
   "unicorn/prefer-continue": [
     "error",
     {
@@ -2285,13 +2271,6 @@ exports[`Снапшот итоговых правил > React (src/Example.tsx) 
   "unicorn/prefer-math-constants": "error",
   "unicorn/prefer-math-min-max": "error",
   "unicorn/prefer-math-trunc": "error",
-  "unicorn/prefer-minimal-ternary": [
-    "error",
-    {
-      "checkComputedMemberAccess": false,
-      "checkVaryingBase": false,
-    },
-  ],
   "unicorn/prefer-modern-dom-apis": "error",
   "unicorn/prefer-modern-math-apis": "error",
   "unicorn/prefer-module": "error",
@@ -2383,7 +2362,7 @@ exports[`Снапшот итоговых правил > React (src/Example.tsx) 
   "unicorn/prefer-smaller-scope": [
     "error",
     {
-      "checkTypeAliases": true,
+      "checkTypeAliases": false,
     },
   ],
   "unicorn/prefer-split-limit": "error",
@@ -2416,15 +2395,6 @@ exports[`Снапшот итоговых правил > React (src/Example.tsx) 
     },
   ],
   "unicorn/prefer-temporal-conversion": "error",
-  "unicorn/prefer-ternary": [
-    "error",
-    "always",
-    {
-      "checkComputedMemberAccess": false,
-      "checkNestedTernaries": false,
-      "checkVaryingBase": false,
-    },
-  ],
   "unicorn/prefer-then-catch": "error",
   "unicorn/prefer-toggle-attribute": "error",
   "unicorn/prefer-top-level-await": "error",
@@ -3658,13 +3628,6 @@ exports[`Снапшот итоговых правил > TypeScript (src/example.
     },
   ],
   "unicorn/no-nonstandard-builtin-properties": "error",
-  "unicorn/no-null": [
-    "error",
-    {
-      "checkArguments": true,
-      "checkStrictEquality": false,
-    },
-  ],
   "unicorn/no-object-as-default-parameter": "error",
   "unicorn/no-object-methods-with-collections": "error",
   "unicorn/no-optional-chaining-on-undeclared-variable": "error",
@@ -3854,13 +3817,6 @@ exports[`Снапшот итоговых правил > TypeScript (src/example.
   "unicorn/prefer-class-fields": "error",
   "unicorn/prefer-classlist-toggle": "error",
   "unicorn/prefer-code-point": "error",
-  "unicorn/prefer-combined-guards": [
-    "error",
-    {
-      "checkCompoundConditions": false,
-      "checkMultiStatementBodies": false,
-    },
-  ],
   "unicorn/prefer-continue": [
     "error",
     {
@@ -3939,13 +3895,6 @@ exports[`Снапшот итоговых правил > TypeScript (src/example.
   "unicorn/prefer-math-constants": "error",
   "unicorn/prefer-math-min-max": "error",
   "unicorn/prefer-math-trunc": "error",
-  "unicorn/prefer-minimal-ternary": [
-    "error",
-    {
-      "checkComputedMemberAccess": false,
-      "checkVaryingBase": false,
-    },
-  ],
   "unicorn/prefer-modern-dom-apis": "error",
   "unicorn/prefer-modern-math-apis": "error",
   "unicorn/prefer-module": "error",
@@ -4037,7 +3986,7 @@ exports[`Снапшот итоговых правил > TypeScript (src/example.
   "unicorn/prefer-smaller-scope": [
     "error",
     {
-      "checkTypeAliases": true,
+      "checkTypeAliases": false,
     },
   ],
   "unicorn/prefer-split-limit": "error",
@@ -4070,15 +4019,6 @@ exports[`Снапшот итоговых правил > TypeScript (src/example.
     },
   ],
   "unicorn/prefer-temporal-conversion": "error",
-  "unicorn/prefer-ternary": [
-    "error",
-    "always",
-    {
-      "checkComputedMemberAccess": false,
-      "checkNestedTernaries": false,
-      "checkVaryingBase": false,
-    },
-  ],
   "unicorn/prefer-then-catch": "error",
   "unicorn/prefer-toggle-attribute": "error",
   "unicorn/prefer-top-level-await": "error",
@@ -5311,13 +5251,6 @@ exports[`Снапшот итоговых правил > Vue (src/Example.vue) 1`
     },
   ],
   "unicorn/no-nonstandard-builtin-properties": "error",
-  "unicorn/no-null": [
-    "error",
-    {
-      "checkArguments": true,
-      "checkStrictEquality": false,
-    },
-  ],
   "unicorn/no-object-as-default-parameter": "error",
   "unicorn/no-object-methods-with-collections": "error",
   "unicorn/no-optional-chaining-on-undeclared-variable": "error",
@@ -5507,13 +5440,6 @@ exports[`Снапшот итоговых правил > Vue (src/Example.vue) 1`
   "unicorn/prefer-class-fields": "error",
   "unicorn/prefer-classlist-toggle": "error",
   "unicorn/prefer-code-point": "error",
-  "unicorn/prefer-combined-guards": [
-    "error",
-    {
-      "checkCompoundConditions": false,
-      "checkMultiStatementBodies": false,
-    },
-  ],
   "unicorn/prefer-continue": [
     "error",
     {
@@ -5592,13 +5518,6 @@ exports[`Снапшот итоговых правил > Vue (src/Example.vue) 1`
   "unicorn/prefer-math-constants": "error",
   "unicorn/prefer-math-min-max": "error",
   "unicorn/prefer-math-trunc": "error",
-  "unicorn/prefer-minimal-ternary": [
-    "error",
-    {
-      "checkComputedMemberAccess": false,
-      "checkVaryingBase": false,
-    },
-  ],
   "unicorn/prefer-modern-dom-apis": "error",
   "unicorn/prefer-modern-math-apis": "error",
   "unicorn/prefer-module": "error",
@@ -5690,7 +5609,7 @@ exports[`Снапшот итоговых правил > Vue (src/Example.vue) 1`
   "unicorn/prefer-smaller-scope": [
     "error",
     {
-      "checkTypeAliases": true,
+      "checkTypeAliases": false,
     },
   ],
   "unicorn/prefer-split-limit": "error",
@@ -5723,15 +5642,6 @@ exports[`Снапшот итоговых правил > Vue (src/Example.vue) 1`
     },
   ],
   "unicorn/prefer-temporal-conversion": "error",
-  "unicorn/prefer-ternary": [
-    "error",
-    "always",
-    {
-      "checkComputedMemberAccess": false,
-      "checkNestedTernaries": false,
-      "checkVaryingBase": false,
-    },
-  ],
   "unicorn/prefer-then-catch": "error",
   "unicorn/prefer-toggle-attribute": "error",
   "unicorn/prefer-top-level-await": "error",
@@ -7951,13 +7861,6 @@ exports[`Снапшот итоговых правил > Тесты Vitest (src/e
     },
   ],
   "unicorn/no-nonstandard-builtin-properties": "error",
-  "unicorn/no-null": [
-    "error",
-    {
-      "checkArguments": true,
-      "checkStrictEquality": false,
-    },
-  ],
   "unicorn/no-object-as-default-parameter": "error",
   "unicorn/no-object-methods-with-collections": "error",
   "unicorn/no-optional-chaining-on-undeclared-variable": "error",
@@ -8147,13 +8050,6 @@ exports[`Снапшот итоговых правил > Тесты Vitest (src/e
   "unicorn/prefer-class-fields": "error",
   "unicorn/prefer-classlist-toggle": "error",
   "unicorn/prefer-code-point": "error",
-  "unicorn/prefer-combined-guards": [
-    "error",
-    {
-      "checkCompoundConditions": false,
-      "checkMultiStatementBodies": false,
-    },
-  ],
   "unicorn/prefer-continue": [
     "error",
     {
@@ -8232,13 +8128,6 @@ exports[`Снапшот итоговых правил > Тесты Vitest (src/e
   "unicorn/prefer-math-constants": "error",
   "unicorn/prefer-math-min-max": "error",
   "unicorn/prefer-math-trunc": "error",
-  "unicorn/prefer-minimal-ternary": [
-    "error",
-    {
-      "checkComputedMemberAccess": false,
-      "checkVaryingBase": false,
-    },
-  ],
   "unicorn/prefer-modern-dom-apis": "error",
   "unicorn/prefer-modern-math-apis": "error",
   "unicorn/prefer-module": "error",
@@ -8330,7 +8219,7 @@ exports[`Снапшот итоговых правил > Тесты Vitest (src/e
   "unicorn/prefer-smaller-scope": [
     "error",
     {
-      "checkTypeAliases": true,
+      "checkTypeAliases": false,
     },
   ],
   "unicorn/prefer-split-limit": "error",
@@ -8363,15 +8252,6 @@ exports[`Снапшот итоговых правил > Тесты Vitest (src/e
     },
   ],
   "unicorn/prefer-temporal-conversion": "error",
-  "unicorn/prefer-ternary": [
-    "error",
-    "always",
-    {
-      "checkComputedMemberAccess": false,
-      "checkNestedTernaries": false,
-      "checkVaryingBase": false,
-    },
-  ],
   "unicorn/prefer-then-catch": "error",
   "unicorn/prefer-toggle-attribute": "error",
   "unicorn/prefer-top-level-await": "error",
