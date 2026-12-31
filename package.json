@@ -32,8 +32,7 @@
     "eslint:fix": "eslint --max-warnings=0 --fix",
     "prepare": "vp config",
     "test": "vp test",
-    "test:coverage": "vp test run --coverage",
-    "typecheck": "tsc --noEmit"
+    "test:coverage": "vp test run --coverage"
   },
   "dependencies": {
     "@e18e/eslint-plugin": "^0.8.1",
