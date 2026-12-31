@@ -12,6 +12,9 @@ export default [
       "unicorn/filename-case": "off",
       "unicorn/name-replacements": "off",
       "unicorn/no-anonymous-default-export": "off",
+      // Правила для комментариев противоречат принятому формату JSDoc
+      "unicorn/no-asterisk-prefix-in-documentation-comments": "off",
+      "unicorn/single-line-block-comment-style": "off",
       "unicorn/switch-case-braces": ["error", "avoid"],
     },
   },
