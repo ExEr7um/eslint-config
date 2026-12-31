@@ -1,1 +1,1 @@
-vp staged
+bun --bun run vp staged
